@@ -1,0 +1,6 @@
+{
+  "name": "HyperDrive: Zero-G",
+  "description": "A high-speed 3D futuristic zero-gravity spacecraft racing game with drift mechanics, AI competitors, and cyberpunk graphics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
